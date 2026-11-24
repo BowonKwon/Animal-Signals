@@ -92,6 +92,10 @@ a.term:hover,a.term:focus-visible{color:var(--accent)}
 .sumbox dt{color:var(--muted);font-size:.86rem;padding-top:.14rem;white-space:nowrap}
 .sumbox dd{margin:0}
 .readnote{font-size:.92rem;max-width:54rem;margin:.5rem 0 1rem}
+.figintro{font-weight:600;max-width:54rem;margin:.8rem 0 .4rem}
+.fignote{font-size:.92rem;max-width:54rem;margin:.8rem 0 1.1rem;padding-top:.4rem;border-top:1px solid var(--line2)}
+.fignote p{margin:.4rem 0}
+.fignote b{font-weight:700}
 .howto{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.6rem 1rem;margin:.6rem 0 1rem;box-shadow:var(--shadow);border-top:1px solid var(--line)}
 .howto summary{font-weight:600}
 .howto dl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem 1rem;margin:.7rem 0 .3rem;font-size:.92rem}
